@@ -1,0 +1,16 @@
+<table border="3">
+    <tr>
+        <td>id</td>
+        <td>name</td>
+        <td>sexe</td>
+        <td>details</td>
+    </tr>
+    {% for i in listanimal %}
+    <tr>  
+        <td>{{ i.id }}</td>
+        <td>{{ i.name }}</td>
+        <td>{{ i.sexe }}</td>
+        <td><a href="{{ path('app_detailsanimal', {'id': i.id}) }}">details</a></td>
+    </tr>
+    {% endfor %}
+</table>
